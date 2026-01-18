@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Juan Camilo Loaiza Alarcon CV</title>
+    <link rel="icon" type="image/png" href="ruta/a/tu/icono.png">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo"></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="menu" id="menu">
+            <li><a class="active" href="#page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+
+    <main> 
+        <div id="page">
+            <header>
+                <img class="profile" src="images/profile.jpg">
+                <div class="space"></div>
+                <div class="headerText">
+                    <h1>Juan Camilo Loaiza Alarcon</h1>
+                    <h3>Computer Science Student</h3>
+                    <div class="contDet">
+                        <img src="images/phone.png">
+                        +1 514-709-0298
+                    </div>
+                    <div class="contDet">
+                        <img src="images/mail.webp">
+                        ingjcloaiza@gmail.com
+                    </div>
+                    <div class="contDet">
+                        <img src="images/address.jpg">
+                        Montreal, Canada
+                    </div>
+                </div>
+            </header>
+
+            <div class="info">
+                <h1>Welcome!</h1>
+                <hr>
+                <p>Thank you for visiting my personal CV page. Here, you'll find a detailed overview of my professional background, skills, and experiences. Whether you're a potential employer, collaborator, or just curious, feel free to explore using the top navigation bar and reach out if you'd like to connect!</p>
+                <br>
+                <h1>A little about me:</h1>
+                <hr>
+                <p>I am a passionate and curious student with a strong interest in technology and continuous learning. My goal is to grow both personally and professionally by embracing new challenges and expanding my skill set in the world of programming and software development.</p>
+                <p>I hold a degree in Electrical Engineering, earned in my home country, Colombia. This background has given me a solid foundation in problem-solving and analytical thinking, which I now apply to the field of technology as I continue my journey in the world of coding and innovation.</p>
+                <br>
+                <center><h1>Download Resume</h1></center>
+                <hr>
+                <center><a href="CV_English.pdf" download id="download">Download PDF</a></center>
+            </div>
+            <footer>
+                © Juan Camilo Loaiza Alarcon - 2025
+            </footer>
+        </div>
+    </main>
+</body>
+</html>

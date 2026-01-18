@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Juan Camilo Loaiza Alarcon CV</title>
+    <link rel="icon" type="image/png" href="ruta/a/tu/icono.png">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo"></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="menu" id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="#page">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+
+    <main> 
+        <div id="page">
+            <header>
+                <img class="profile" src="images/profile.jpg">
+                <div class="space"></div>
+                <div class="headerText">
+                    <h1>Juan Camilo Loaiza Alarcon</h1>
+                    <h3>Computer Science Student</h3>
+                    <div class="contDet">
+                        <img src="images/phone.png">
+                        +1 514-709-0298
+                    </div>
+                    <div class="contDet">
+                        <img src="images/mail.webp">
+                        ingjcloaiza@gmail.com
+                    </div>
+                    <div class="contDet">
+                        <img src="images/address.jpg">
+                        Montreal, Canada
+                    </div>
+                </div>
+            </header>
+
+            <div class="info">
+                <h1>Skills</h1>
+                <hr>
+                <h3>Technical skills:</h3>
+                <ul class="styled-list">
+                    <li>Proficiency in Office software.</li>
+                    <li>Advanced knowledge of computer science.</li>
+                    <li>Proficiency in design software.</li>
+                    <li>3D printer operation and upkeep.</li>
+                </ul>
+                <h3>General skills:</h3>
+                <ul class="styled-list">
+                    <li>Teamwork.</li>
+                    <li>Proactive.</li>
+                    <li>Fast learner.</li>
+                    <li>Assertive communication</li>
+                    <li>Responsability.</li>
+                    <li>Autonomy</li>
+                </ul>
+                <br>
+
+                <h1>Languages:</h1>
+                <hr>
+                <table>
+                    <tr>
+                        <td>Spanish:<br>
+                            <meter class="lang-meter" value="100" min="0" max="100"></meter>
+                        </td>
+                        <td>English:<br>
+                            <meter class="lang-meter" value="85" min="0" max="100"></meter>
+                        </td>
+                        <td>French:<br>
+                            <meter class="lang-meter" value="65" min="0" max="100"></meter>
+                        </td>
+                    </tr>
+                </table>
+                <br>
+
+                <h1>Programms / Tools:</h1>
+                <hr>
+                <ul class="styled-list">
+                    <li>HTML.</li>
+                    <li>CSS.</li>
+                    <li>JavaScript.</li>
+                    <li>Java.</li>
+                    <li>SQL.</li>
+                    <li>Python.</li>
+                    <li>Git.</li>
+                    <li>Selenium.</li>
+                    <li>Katalon.</li>
+                    <li>Autodesk Fusion 360.</li>
+                    <li>Autodesk AutoCAD.</li>
+                    <li>DiaLux Evo.</li>
+                </ul>
+
+            </div>
+            <footer>
+                © Juan Camilo Loaiza Alarcon - 2025
+            </footer>
+        </div>
+    </main>
+</body>
+</html>

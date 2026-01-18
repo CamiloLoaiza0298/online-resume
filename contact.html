@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Juan Camilo Loaiza Alarcon CV</title>
+    <link rel="icon" type="image/png" href="ruta/a/tu/icono.png">
+    <script src="js/formValidation.js"></script>
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo"></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="menu" id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a class="active" href="#page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+
+    <main>
+        <div id="page">
+            <header>
+                <img class="profile" src="images/profile.jpg">
+                <div class="space"></div>
+                <div class="headerText">
+                    <h1>Juan Camilo Loaiza Alarcon</h1>
+                    <h3>Computer Science Student</h3>
+                    <div class="contDet">
+                        <img src="images/phone.png">
+                        +1 514-709-0298
+                    </div>
+                    <div class="contDet">
+                        <img src="images/mail.webp">
+                        ingjcloaiza@gmail.com
+                    </div>
+                    <div class="contDet">
+                        <img src="images/address.jpg">
+                        Montreal, Canada
+                    </div>
+                </div>
+            </header>
+
+            <div class="info">
+                <h1>Contact me:</h1>
+                <hr>
+                <p>Please fill the form to communicate with me:</p>
+                <br>
+                <center>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject of your message">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit">Send Message</button>
+                        </div>
+                    </form>
+                </center>
+                
+            </div>
+            <footer>
+                © Juan Camilo Loaiza Alarcon - 2025
+            </footer>
+        </div>
+    </main>
+</body>
+
+</html>

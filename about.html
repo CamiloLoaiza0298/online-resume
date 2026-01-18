@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Juan Camilo Loaiza Alarcon CV</title>
+    <link rel="icon" type="image/png" href="ruta/a/tu/icono.png">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo"></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="menu" id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="#page">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+
+    <main> 
+        <div id="page">
+            <header>
+                <img class="profile" src="images/profile.jpg">
+                <div class="space"></div>
+                <div class="headerText">
+                    <h1>Juan Camilo Loaiza Alarcon</h1>
+                    <h3>Computer Science Student</h3>
+                    <div class="contDet">
+                        <img src="images/phone.png">
+                        +1 514-709-0298
+                    </div>
+                    <div class="contDet">
+                        <img src="images/mail.webp">
+                        ingjcloaiza@gmail.com
+                    </div>
+                    <div class="contDet">
+                        <img src="images/address.jpg">
+                        Montreal, Canada
+                    </div>
+                </div>
+            </header>
+
+            <div class="info">
+                <h1>About me</h1>
+                <hr>
+                <p>Hello! My name is Juan Camilo Loaiza, I'm a passionate student and aspiring developer with a strong curiosity for technology and continuous learning. I'm always eager to take on new challenges that allow me to improve my skills.</p>
+                <p>I hold a degree in Electrical Engineering, which I obtained in my home country, Colombia. This background has equipped me with a strong foundation in analytical thinking, problem-solving, and working on complex systems—skills I now apply in the field of software development.</p>
+                <p>My current studying focus is on web development, Java programming and databases. I'm learning both frontend and backend technologies and enjoy turning ideas into practical digital solutions.</p>
+                <p>I speak Spanish, English and French, and I'm open to work opportunities, internships, or projects where I can contribute while continuing to grow.</p>
+                <p>My goal is to become a well-rounded developer and be part of innovative teams that create technology with a real-world impact.</p>                
+                <br>
+                <h1>Education</h1>
+                <hr>
+                <ul class="styled-list">
+                    <li><b>LEA.CQ Computer Science Technology - Software Testing ACS.<city>Montreal, Canada</city></b></li>
+                    <p class="year">2024 - Present</p>
+                    <p class="edu">Matrix College of Management, Technology and Healthcare Inc.</p>
+                    <br>
+
+                    <li><b>Electrical Engineering.<city>Manizales, Colombia</city></b></li>
+                    <p class="year">2016 - 2022</p>
+                    <p class="edu">Universidad Nacional de Colombia.</p>
+                    <br>
+
+                    <li><b>International Academic Exchange.<city>Amiens, France</city></b></li>
+                    <p class="year">2020</p>
+                    <p class="edu">Université de Picardie Jules Verne.</p>
+                    <br>
+                </ul>
+                <br>
+
+                <h1>Achievements / Certifications</h1>
+                <hr>
+                <ul class="styled-list">
+                    <li><b>Python for Everybody Specialization.</b></li>
+                    <p class="year">Issued Aug 2024</p>
+                    <p class="edu">University of Michigan.</p><br>
+                    <ul class="sublist">
+                        <li>Programming for Everybody (Getting Started with Python).</li>
+                        <li>Python Data Structures.</li>
+                        <li>Using Python to Access Web Data.</li>
+                        <li>Using Databases with Python.</li>
+                        <li>Capstone: Retrieving, Processing and Visualizing Data with Python.</li>
+                    </ul>
+                    <br>
+                    
+                    <li><b>Web Applications for Everybody Specialization.</b></li>
+                    <p class="year">Issued Apr 2024</p>
+                    <p class="edu">University of Michigan.</p><br>
+                    <ul class="sublist">
+                        <li>Building Web Applications in PHP.</li>
+                        <li>Introduction to Structured Query Language (SQL).</li>
+                        <li>Building Database Applications in PHP.</li>
+                        <li>Javascript, jQuery and JSON.</li>
+                    </ul>
+                    <br>
+                </ul>
+                <br>
+
+                <h1>Professional Experience</h1>
+                <hr>
+                <ul class="styled-list">
+                    <li><b>Event Attendat<city>Laval, Canada</city></b></li>
+                    <p class="year">June 2024 - Present</p>
+                    <p class="edu">CHÂTEAU ROYAL RECEPTION & CONVENTION HALLS.</p>
+                    <h4>Main responsabilities:</h4>
+                    <ul class="sublist">
+                        <li><b>Prepare event spaces:</b> Set up rooms (tables, chairs, decorations, equipment)
+to ensure they are ready before the event begins.</li>
+                        <li><b>Handle client requests:</b> Address specific requests from clients or event
+organizers to ensure their satisfaction.</li>
+                        <li><b>Assist with equipment setup:</b> Help to install necessary equipment for the
+event, such as projectors, microphones, or other audiovisual tools.</li>
+                        <li><b>Support service staff:</b> Work closely with the service team to ensure food,
+beverages, and services are delivered effectively.</li>
+                        <li><b>Monitor supply inventory:</b> Ensure all necessary materials for the event are
+available and in good condition (napkins, cutlery, glassware, etc.).</li>
+                        <li><b>Dismantle and clean up after events:</b> Remove used materials, clean, and
+reset the space for upcoming events.</li>
+                    </ul>
+                    <br>
+
+                    <li><b>Resident Site Engineer<city>Manizales, Colombia</city></b></li>
+                    <p class="year">Sept. 2023 - Dec. 2023</p>
+                    <p class="edu">CONERCOM S.A.S.</p>
+                    <h4>Main responsabilities:</h4>
+                    <ul class="sublist">
+                        <li>Supervise and manage electrical projects on construction sites or industrial
+installations, ensuring that electrical systems are built according to
+specifications, comply with regulations and safety standards, and resolving
+technical issues during the construction process.</li>
+                    </ul>
+                    <br>
+
+                    <li><b>Production Engineer<city>Manizales, Colombia</city></b></li>
+                    <p class="year">July 2022 - Aug. 2023</p>
+                    <p class="edu">NOATEC S.A.S.</p>
+                    <h4>Main responsabilities:</h4>
+                    <ul class="sublist">
+                        <li>Analyze, design, and modify manufacturing methods, techniques, tools, and
+equipment using technology to improve product quality and reduce
+manufacturing time and costs.</li>
+                    </ul>
+                </ul>
+
+            </div>
+            <footer>
+                © Juan Camilo Loaiza Alarcon - 2025
+            </footer>
+        </div>
+    </main>
+</body>
+</html>
